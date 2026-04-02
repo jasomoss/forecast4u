@@ -1,0 +1,40 @@
+.day-forecast {
+  margin-bottom: 0.5rem;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 1rem;
+  }
+
+  &__day {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--cds-text-primary, #161616);
+  }
+
+  &__range {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.875rem;
+  }
+
+  &__high {
+    color: var(--cds-support-error, #da1e28);
+    font-weight: 600;
+  }
+
+  &__low {
+    color: var(--cds-link-primary, #0f62fe);
+    font-weight: 600;
+  }
+
+  &__slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 1rem 0;
+  }
+}

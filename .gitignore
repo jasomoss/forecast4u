@@ -1,0 +1,9 @@
+node_modules/
+storybook/node_modules/
+dist/
+storybook/storybook-static/
+.env
+.env.local
+.vscode/
+.DS_Store
+*.local

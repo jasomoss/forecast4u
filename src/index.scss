@@ -1,0 +1,56 @@
+// IBM Carbon Design System - base styles
+@use '@carbon/react';
+
+// Global resets and base
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+// Carbon search override for header
+.cds--search {
+  background: rgba(255, 255, 255, 0.1);
+
+  .cds--search-input {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    &:focus {
+      border-bottom-color: #ffffff;
+      background: rgba(255, 255, 255, 0.15);
+    }
+  }
+
+  .cds--search-magnifier-icon,
+  .cds--search-close {
+    fill: rgba(255, 255, 255, 0.8);
+  }
+}
+
+// Carbon button in header
+.cds--btn--primary {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+}
