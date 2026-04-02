@@ -7,7 +7,7 @@ import { WeatherPage } from './pages/WeatherPage'
 import './builder/registerComponents'
 
 // Initialize Builder.io with your public API key
-builder.init('240ec9b2fb90440199f18f79259442db')
+builder.init(import.meta.env.VITE_BUILDER_API_KEY)
 
 export default function App() {
   return (
